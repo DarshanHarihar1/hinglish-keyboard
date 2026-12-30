@@ -209,7 +209,9 @@ final class Keyboard: UIInputViewController {
     mic.isEnabled = ready && !waiting && (live || state?.id == "")
     let text: String
     if !ready {
-      if paused {
+      if !hasFullAccess {
+        text = "Turn on Full Access in Settings"  // without it iOS hides the app's state
+      } else if paused {
         text = "Paused. Resume in the app"
       } else if let staleSince, Date().timeIntervalSince(staleSince) < 1.5 {
         text = "Connecting…"

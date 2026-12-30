@@ -27,7 +27,7 @@ Needs iOS 17+, Xcode 16+, Rust (`brew install rustup`) and an Apple account for 
 2. Create `Local.xcconfig` with `APP_ID = your.unique.id` and `DEVELOPMENT_TEAM = YOURTEAMID`.
 3. Open `HinglishKeyboard.xcodeproj`, choose your iPhone and press Run.
 4. In the app, allow the microphone, open Settings (the gear), and add your own OpenAI API key. OpenAI bills you for what you use.
-5. In iPhone Settings → General → Keyboard → Keyboards, add **Hinglish**.
+5. In iPhone Settings → General → Keyboard → Keyboards, add **Hinglish**, then tap it and turn on **Allow Full Access**. The keyboard needs it to reach the app.
 
 The microphone stays on in the background until you tap the pause button in the app. Idle audio is discarded.
 
