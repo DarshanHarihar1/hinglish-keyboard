@@ -1,0 +1,13 @@
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+Local.xcconfig
+Bridge.h
+*.a
+*.tzf
+*.onnx
+License.txt
+MyStyle.swift
+.env*

@@ -1,0 +1,4 @@
+// Modified from the original Apache 2.0 version; see LICENSE.
+// Override both values in Local.xcconfig for physical device signing.
+APP_ID = org.example.hinglish
+#include? "Local.xcconfig"
